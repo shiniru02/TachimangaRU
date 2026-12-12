@@ -20,7 +20,7 @@ PKG_PREFIX = "ru.tachimanga.ext."
 REPO_META = {
     "name": "Tachimanga Sources for Russians",
     "shortName": "ru-sources",
-    "website": "https://github.com/Sw1tchtaks/tachimanga-sources-for-russians",
+    "website": "https://github.com/shiniru02/tachimanga-sources-for-russians",
 }
 
 

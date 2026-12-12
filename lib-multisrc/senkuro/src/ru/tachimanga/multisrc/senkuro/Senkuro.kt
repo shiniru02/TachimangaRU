@@ -59,7 +59,7 @@ abstract class Senkuro : RuSource() {
     override fun isOwnHost(host: String): Boolean = host.startsWith("api.senk")
 
     override fun headersBuilder(): Headers.Builder = super.headersBuilder()
-        .set("User-Agent", "Tachiyomi (+https://github.com/Sw1tchtaks/tachimanga-sources-for-russians)")
+        .set("User-Agent", "Tachiyomi (+https://github.com/shiniru02/tachimanga-sources-for-russians)")
         .set("App-Id", appId)
         .set("App-Version", "060626")
 

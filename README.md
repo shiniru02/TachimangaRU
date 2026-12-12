@@ -8,7 +8,7 @@
 2. Нажмите **Добавить** и вставьте адрес:
 
 ```
-https://raw.githubusercontent.com/Sw1tchtaks/tachimanga-sources-for-russians/repo/index.min.json
+https://raw.githubusercontent.com/shiniru02/tachimanga-sources-for-russians/repo/index.min.json
 ```
 
 3. Вернитесь в **Расширения** и установите нужные источники.

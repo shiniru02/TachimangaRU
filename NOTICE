@@ -1,5 +1,5 @@
 Tachimanga Sources for Russians
-Copyright 2026 Sw1tchtaks
+Copyright 2026 shiniru02
 
 Parts of the source code (Senkuro, Senkognito, ReadManga, AllHentai, MangaBuff,
 InkStory) are adapted from keiyoushi/extensions-source
@@ -7,4 +7,4 @@ InkStory) are adapted from keiyoushi/extensions-source
 Apache License 2.0.
 
 Site logic, mirrors and settings are also based on
-Sw1tchtaks/aidoku-sources-for-russians and its fork by redcatpet.
+shiniru02/aidoku-sources-for-russians and its fork by redcatpet.
