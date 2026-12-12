@@ -491,7 +491,7 @@ class InkStory : RuSource() {
         private const val PREF_API = "inkstory_api"
         private const val API_DEFAULT = "https://api.inkstory.net"
         private val API_OPTIONS = listOf("api.inkstory.net" to "https://api.inkstory.net", "api.inuko.me" to "https://api.inuko.me")
-        private const val READER_UA = "Tachiyomi (+https://github.com/shiniru02/tachimanga-sources-for-russians)"
+        private const val READER_UA = "Tachiyomi (+https://github.com/shiniru02/TachimangaRU)"
         private const val BROWSER_UA =
             "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
         private const val PREF_BRANCH_MODE = "inkstory_chapter_branch_mode"

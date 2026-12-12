@@ -14,7 +14,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "tachimanga-sources-for-russians"
+rootProject.name = "TachimangaRU"
 
 // Every folder in src/<lang>/<name> is one extension.
 File(rootDir, "src").listFiles()?.filter { it.isDirectory }?.sorted()?.forEach { langDir ->
